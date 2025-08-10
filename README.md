@@ -229,7 +229,7 @@ cached_data = job_search_handler.get_configuration()
 
 This pattern ensures that all cache operations follow the same structure and can be easily managed and invalidated.
 
-Additionaly support for read-through caches is also present.
+**Additionaly support for read-through caches is also present.**
 
 ## Production Deployment
 
