@@ -4,7 +4,7 @@ A distributed job aggregation platform built with Django REST Framework that aut
 
 ## What This Is
 
-This is a job aggregation API that solves the problem of manually checking multiple job boards. Instead of visiting LinkedIn, Naukri, and other sites individually, this platform automatically scrapes job postings and provides a clean API for your applications.
+This is a job aggregation API. Instead of visiting job boards like LinkedIn, Naukri, etc, this platform automatically scrapes job postings and provides a clean API for your applications.
 
 ## Architecture Overview
 
